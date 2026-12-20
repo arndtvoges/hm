@@ -2,7 +2,7 @@
   "name": "hm",
   "version": "1.1.0",
   "description": "Write shell command in natural language and hm generates the command for you using AI.",
-  "author": "Arndt Voges",
+  "author": "Arndt Voges (https://arndtvoges.com/)",
   "license": "MIT",
   "repository": {
     "type": "git",

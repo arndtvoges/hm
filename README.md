@@ -158,6 +158,10 @@ bun run lint:fix   # auto-fix
 bun run format     # format all files
 ```
 
+## Author
+
+Built by [Arndt Voges](https://arndtvoges.com/).
+
 ## License
 
 MIT
